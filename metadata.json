@@ -1,0 +1,6 @@
+{
+  "name": "EduTrack",
+  "description": "EduTrack – Smart Student Management Website for colleges and educational organizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
